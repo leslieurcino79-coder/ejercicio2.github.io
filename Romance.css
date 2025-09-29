@@ -1,0 +1,100 @@
+/*establece estilo a la cabecera*/
+header {
+    background-image: url("img/2.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 1%;
+    text-align: center;
+    border-top: 10px solid rgb(45, 3, 3);
+    border-bottom: 10px solid rgb(45, 3, 3);
+    color: rgb(255, 255, 255);
+}
+
+/*establece estilo a la imagen*/
+.imagen-intine{
+    width: 100px; /*ancho de la imagen*/
+    height: auto; /*alto de la imagen que se adapta a lo ancho*/
+    float: right; /*ubicacion de la imagen*/
+    display: inline; /*se muestra en la misma linea que la cabecera*/
+    margin-right: 10px; /*margenes dentro de la cabecera*/
+    margin-top: 40px; /*margen dentro de la cabecera*/
+    
+}
+
+.navbar-intine{
+    width: 35px;
+    height: auto;
+    margin: 10px;
+    text-decoration: none;
+}
+   
+/*estilo para la barra de navegacion*/
+.navbar ul{
+    text-decoration: none;
+    background-color: rgb(255, 255, 255);
+    list-style: none; /*elimina los marcadores d ela lista*/
+    display: flex ; /*crea un contenedor que permitea sus*/
+    justify-content: flex-start; /*los botones se distribuyen de manera*/
+    padding: 10 20px; /*espacio interno*/
+    margin: 0; /*margente entre la barra y el header*/
+    border-radius: 10px;
+    border: none;
+    
+}
+/*establece estilo para los botones*/
+.btn-nav{
+    background-color: rgb (220,134, 11); /*color de fondo del botol*/
+    color: rgb(43, 6, 6) (4,0,2); /*color del texto del boton*/
+    border: 5px solid rgb(44, 3, 3); /*elimmina el borde que estaba predeterminado en los botones*/
+    padding: 5px 30px; /*es el espacio interno entre los botones*/
+    font-size: 17px; /*tamaño de la fuente*/
+    cursor: pointer; /*cambia el cursor a una mano cuando pasa por encima del boton*/
+    margin: 0px 100px;
+}
+/* Estilo para cuando se pasa el cursor sobre los botones*/
+.btn-nav:hover{
+    background-color: rgb(45, 3 ,3);
+    color:rgb(45, 3 ,3);
+}
+.contenedor{
+    display:flex;/* mas crece la informacio*/
+    width: 100ww;
+}
+
+.articulo{
+    background-color: rgb(23, 1, 1);
+    flex: 3;
+    padding: 20px;
+    color: rgb(240, 214, 214);
+    text-align: justify;
+    font-size: 10px;
+    
+}
+
+.pie{
+    background-color: rgb(243, 195, 195);
+}
+
+.propaganda{
+    background-color: rgb(23, 1, 1);
+    flex: 1px;
+    padding: 10px;
+    color:rgb(241, 220, 220);
+    margin: 10px;
+    padding: auto;
+    font-size: 15px; /*tamaño de la fuente*/
+}
+
+.body{
+    margin: 5;
+}
+
+.imagen-internal{
+    width: 400px; /*ancho de la imagen*/
+    height: auto; /*alto de la imagen que se adapta a lo ancho*/
+    float: left; /*ubicacion de la imagen*/
+    display: internal; /*se muestra en la misma linea que la cabecera*/
+    margin-right: 50px; /*margenes dentro de la cabecera*/
+    margin-top: 50px; /*margen dentro de la cabecera*/
+}
